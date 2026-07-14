@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- bootstrap -->
+    <!-- css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- favicon -->
+    <link rel="icon" type="image/png"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnJHol8N4COtqMJIPcabXJyMlPAyOtWAJo9DwOOyseNXFEdWIO15YsMWo&s=10">
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.min.css"
+        integrity="sha512-F/yRpRY8sctKzP7exU5PLGejwg/QtjDX6CIy/41nApe7JqdZgCcCzJTNq9Rcp/XwbeeTGillGevBakruY15pxA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Aos animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <h1><i class="fa-solid fa-bowl-food" style="color: rgb(12, 12, 13);"></i>Burger Lounge</h1>
+        <div class="navbar">
+            <ul>
+                <li> <a href="">Home</a></li>
+                <li><a href="">Menu</a></li>
+                <li><a href="">Form</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- banner -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://i.pinimg.com/1200x/0d/31/5b/0d315bcb48770de5fc89fafb4253233f.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvHIkzOmTWc54j876r9HTct5wLK4Q0NZ5pHVLsZdiYhdE8sCQnrB4uJNg&s=10"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://img.magnific.com/free-psd/food-menu-restaurant-social-media-cover-template_202595-368.jpg?semt=ais_hybrid&w=740&q=80"
+                    class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- Menu Card -->
+    <section>
+        <h2>Menu Card</h2>
+        <div class="row">
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/736x/eb/cb/c6/ebcbc6aaa9deca9d6efc1efc93b66945.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="300px" src="https://i.pinimg.com/736x/3e/c9/fe/3ec9fe32c6217014789b5f42e2343f47.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/736x/d8/ec/2f/d8ec2f901aa4e993beddd1f3b11f345a.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>   
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/736x/0e/76/0b/0e760b63f4e17f7a73c4fc91a6afde03.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>   
+            </div>
+        </div>
+        <div class="row">
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/1200x/c7/7f/17/c77f177e943f6b9eab7bd98f23ec255f.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>      
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="300px" src="https://i.pinimg.com/736x/e1/6c/6a/e16c6abdb9e04596239436e47178c1cc.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>     
+                </div>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/736x/7e/24/1c/7e241c32003c436bc00a7cd18a6a276b.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>    
+                </div>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img height="200px" src="https://i.pinimg.com/1200x/e0/dd/c0/e0ddc0615de172b35cc1d5b838772c4e.jpg"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        cards content.</p>      
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Reservation Form -->
+
+    <section class="bg-orange-500">
+        <h2>Reservation Form</h2>
+        <div>
+            <form class="max-w-md mx-auto bg-white">
+                <div class="relative z-0 w-full mb-5 group">
+                    <input type="email" name="floating_email" id="floating_email"
+                        class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                        placeholder=" " required />
+                    <label for="floating_email"
+                        class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Email
+                        address</label>
+                </div>
+                <div class="relative z-0 w-full mb-5 group">
+                    <input type="password" name="floating_password" id="floating_password"
+                        class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                        placeholder=" " required />
+                    <label for="floating_password"
+                        class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Password</label>
+                </div>
+                <div class="relative z-0 w-full mb-5 group">
+                    <input type="password" name="repeat_password" id="floating_repeat_password"
+                        class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                        placeholder=" " required />
+                    <label for="floating_repeat_password"
+                        class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Confirm
+                        password</label>
+                </div>
+                <div class="grid md:grid-cols-2 md:gap-6">
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input type="text" name="floating_first_name" id="floating_first_name"
+                            class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_first_name"
+                            class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">First
+                            name</label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input type="text" name="floating_last_name" id="floating_last_name"
+                            class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_last_name"
+                            class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Last
+                            name</label>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 md:gap-6">
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" name="floating_phone" id="floating_phone"
+                            class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_phone"
+                            class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Phone
+                            number</label>
+                    </div>
+                    <div class="relative z-0 w-full mb-5 group">
+                        <input type="text" name="floating_company" id="floating_company"
+                            class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer"
+                            placeholder=" " required />
+                        <label for="floating_company"
+                            class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Company
+                            (Ex. Google)</label>
+                    </div>
+                </div>
+                <button type="submit"
+                    class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Submit</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Reviews -->
+    <section>
+
+        <h2>Reviews</h2>
+        <div class="flex items-center mb-5">
+            <p
+                class="bg-brand-softer text-fg-brand-strong text-sm font-semibold inline-flex items-center p-1.5 rounded-base">
+                8.7</p>
+            <p class="ms-2 font-medium text-heading">Excellent</p>
+            <span class="w-1 h-1 mx-2 rounded-full bg-neutral-quaternary"></span>
+            <p class="text-sm font-medium text-body">376 reviews</p>
+            <a href="#" class="ms-auto text-sm font-medium text-fg-brand hover:underline">Read all reviews</a>
+        </div>
+        <div class="gap-8 sm:grid sm:grid-cols-2">
+            <div>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Staff</dt>
+                    <dd class="flex items-center mb-3">
+                        <div class="w-full bg-neutral-quaternary  rounded-base h-2.5 me-2">
+                            <div class="bg-brand h-2.5 rounded-base" style="width: 88%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">8.8</span>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Comfort</dt>
+                    <dd class="flex items-center mb-3">
+                        <div class="w-full bg-neutral-quaternary   rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 89%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">8.9</span>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Free WiFi</dt>
+                    <dd class="flex items-center mb-3">
+                        <div class="w-full bg-neutral-quaternary rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 88%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">8.8</span>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Facilities</dt>
+                    <dd class="flex items-center">
+                        <div class="w-full bg-neutral-quaternary rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 54%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">5.4</span>
+                    </dd>
+                </dl>
+            </div>
+            <div>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Value for money</dt>
+                    <dd class="flex items-center mb-3">
+                        <div class="w-full bg-neutral-quaternary rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 89%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">8.9</span>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Cleanliness</dt>
+                    <dd class="flex items-center mb-3">
+                        <div class="w-full bg-neutral-quaternary rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 70%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">7.0</span>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt class="text-sm font-medium text-body">Location</dt>
+                    <dd class="flex items-center">
+                        <div class="w-full bg-neutral-quaternary rounded-base h-2.5 me-2">
+                            <div class="bg-orange-500 h-2.5 rounded-base" style="width: 89%"></div>
+                        </div>
+                        <span class="text-sm font-medium text-body">8.9</span>
+                    </dd>
+                </dl>
+            </div>
+        </div>
+
+    </section>
+    <!-- Gallery -->
+    <!-- footer -->
+    <footer class="bg-orange-700 text-center">
+        <!-- Grid container -->
+        <div class="container p-4 pb-0">
+            <!-- Section: Social media -->
+            <section class="mb-4">
+                <!-- Facebook -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #3b5998;"
+                    href="#!" role="button"><i class="fab fa-facebook-f"></i></a>
+
+                <!-- Twitter -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #55acee;"
+                    href="#!" role="button"><i class="fab fa-twitter"></i></a>
+
+                <!-- Google -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #dd4b39;"
+                    href="#!" role="button"><i class="fab fa-google"></i></a>
+
+                <!-- Instagram -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #ac2bac;"
+                    href="#!" role="button"><i class="fab fa-instagram"></i></a>
+
+            </section>
+            <!-- Section: Social media -->
+        </div>
+        <!-- Grid container -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2020 Copyright:
+            <a class="text-body" href="https://BurgerLounge.com/">BurgerLounge.com</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+    <!-- modal for booking -->
+
+</body>
+<script>
+    AOS.init();
+</script>
+
+</html>
